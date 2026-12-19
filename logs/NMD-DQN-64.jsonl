@@ -1,0 +1,4 @@
+{"args": {"model": "DQN", "data_dir": "data", "dataset": "NMD", "seq_len": 64, "epochs": 30, "batch_size": 64, "lr": 0.001, "hidden": 512, "out": "ckpt_cpu", "init": "ckpt_cpu/NMD-CLSTM-64/best.pth", "mutual_mc": "ckpt_cpu/NMD-CLSTM-64/best.pth", "mutual_c": "ckpt_cpu/NMD-Mutual-64/best.pth", "resume": null, "gamma": 0.99, "beta": 0.7, "target_n": 3, "entropy_c": 0.001, "pg_fixed_beta": null, "max_batches": 0, "test_batches": 20, "eval_every": 400, "time_budget": 30.0, "threads": 0, "seed": 0}}
+{"epoch": 0, "step": 400, "test_reward": 3.9238000988960264, "test_mle": 300.66076507568357, "minutes": 9.66461935043335}
+{"epoch": 0, "step": 800, "test_reward": 4.219481420516968, "test_mle": 285.4903228759766, "minutes": 19.04479915301005}
+{"epoch": 0, "step": 1200, "test_reward": 4.281642246246338, "test_mle": 279.6030502319336, "minutes": 28.721690646807353}

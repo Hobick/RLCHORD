@@ -1,0 +1,8 @@
+# upstream author repo (clone separately: https://github.com/Tayjsl97/RL-Chord)
+RL-Chord/
+# full training state (optimizer, resume) — trained weights are in models/
+ckpt/
+# large datasets — take data/ from the upstream repo
+data/slide_win*/
+__pycache__/
+*.pyc

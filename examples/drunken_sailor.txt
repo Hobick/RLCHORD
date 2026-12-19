@@ -1,0 +1,16 @@
+# Sailor's Hornpipe (Jack's the Lad) - Traditional English (public domain)
+title: Sailor's Hornpipe
+tempo: 130
+time: 4/4
+
+melody:
+G4 1/2  F#4 1/2 |  G4 1  G3 1  G3 1  D4 1/2  C4 1/2 |  B3 1/2  D4 1/2  G4 1/2  F#4 1/2  G4 1/2  B4 1/2  A4 1/2  G4 1/2 |  A4 1  A3 1  A3 1  A4 1/2  G4 1/2 |  F#4 1/2  A4 1/2  D5 1  D5 1  E5 1/2  F#5 1/2 |
+G5 1/2  F#5 1/2  E5 1/2  D5 1/2  E5 1/2  D5 1/2  C5 1/2  B4 1/2 |  C5 1/2  B4 1/2  A4 1/2  G4 1/2  G4 1/2  F#4 1/2  E4 1/2  D4 1/2 |  E4 1/2  G4 1/2  F#4 1/2  A4 1/2  G4 1/2  B4 1/2  A4 1/2  C5 1/2 |  B4 1  G4 1  G4 1  D4 1/2  C4 1/2 |
+B3 1/2  D4 1/2  G4 1/2  D4 1/2  B3 1/2  D4 1/2  G4 1/2  D4 1/2 |  E4 1  C4 1  C4 1  E4 1/2  D4 1/2 |  C#4 1/2  E4 1/2  A4 1/2  E4 1/2  C#4 1/2  E4 1/2  A4 1/2  E4 1/2 |  F#4 1  D4 1  D4 1  A4 1/2  B4 1/2 |
+C5 1/2  B4 1/2  C5 1/2  D5 1/2  E5 1/2  D5 1/2  C5 1/2  B4 1/2 |  C5 1/2  B4 1/2  A4 1/2  G4 1/2  G4 1/2  F#4 1/2  E4 1/2  D4 1/2 |  E4 1/2  G4 1/2  F#4 1/2  A4 1/2  G4 1/2  B4 1/2  A4 1/2  C5 1/2 |  B4 1  G4 1  G4 2 |
+
+chords:
+N 1  G 4  G 4  A7 4  D 4 |
+G 2  Em 2  Am 2  D 2  C 2  D7 2  G 4 |
+G 4  C 4  A7 4  D 4 |
+Am 2  D7 2  Am 2  D 2  C 2  D7 2  G 4

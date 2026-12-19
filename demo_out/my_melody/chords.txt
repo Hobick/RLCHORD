@@ -1,0 +1,12 @@
+Jingle Bells  (51 notes, 120 bpm, bar = 4 quarters)
+
+CLSTM:
+  | C | C | C | Am/C | F/C | F | F | Bdim/F G | C | C | C | F | F | F | F | F |
+  agreement with the reference: same chord 50% of the time, same root 53%
+
+DQN:
+  | C | C | C | C | F | F | Am/E D7 | G | C | C | C | C/E | F | F | C/E | C |
+  agreement with the reference: same chord 72% of the time, same root 78%
+
+reference:
+  | C | C | C | C | F | C | D7 | G7 | C | C | C | C | F | C | G7 | C |

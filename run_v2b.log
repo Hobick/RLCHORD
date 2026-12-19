@@ -1,0 +1,87 @@
+ep 0 200/407 train 254.928  9.2 min
+ep 0 400/407 train 245.367  14.9 min
+{"epoch": 0, "train_loss": 245.1262673042916, "test_loss": 250.93894564720893, "lr": 0.001, "minutes": 15.359572796026866}
+{"epoch": 1, "train_loss": 230.0781387880624, "test_loss": 250.8858411235194, "lr": 0.001, "minutes": 20.272422472635906}
+initialised from ckpt_v2/NMD-CLSTM-64/best.pth | new params: 96
+ep 0 50/1631 reward -1.713 rl 25.835 mle 413.355  1.3 min
+ep 0 100/1631 reward 3.023 rl 9.730 mle 343.050  2.5 min
+ep 0 150/1631 reward 3.847 rl 11.761 mle 305.504  3.7 min
+ep 0 200/1631 reward 4.136 rl 12.627 mle 287.089  5.0 min
+ep 0 250/1631 reward 4.288 rl 13.603 mle 277.466  6.2 min
+ep 0 300/1631 reward 4.312 rl 13.379 mle 272.446  7.3 min
+ep 0 350/1631 reward 4.321 rl 13.056 mle 267.560  8.5 min
+ep 0 400/1631 reward 4.336 rl 14.349 mle 264.001  9.7 min
+ep 0 450/1631 reward 4.344 rl 13.499 mle 262.175  10.8 min
+ep 0 500/1631 reward 4.323 rl 13.164 mle 260.382  12.0 min
+{"epoch": 0, "step": 500, "test_reward": 4.327291870117188, "test_mle": 259.9608558654785, "minutes": 12.121020885308583}
+ep 0 550/1631 reward 4.350 rl 13.536 mle 258.266  13.3 min
+ep 0 600/1631 reward 4.303 rl 15.014 mle 258.807  14.5 min
+ep 0 650/1631 reward 4.332 rl 15.686 mle 258.367  15.6 min
+ep 0 700/1631 reward 4.359 rl 16.487 mle 257.498  16.8 min
+ep 0 750/1631 reward 4.319 rl 18.308 mle 257.806  18.0 min
+ep 0 800/1631 reward 4.346 rl 16.157 mle 257.136  19.2 min
+ep 0 850/1631 reward 4.332 rl 16.542 mle 255.978  20.4 min
+ep 0 900/1631 reward 4.362 rl 17.220 mle 255.718  21.6 min
+ep 0 950/1631 reward 4.344 rl 16.932 mle 254.917  22.8 min
+ep 0 1000/1631 reward 4.332 rl 16.178 mle 255.177  24.1 min
+{"epoch": 0, "step": 1000, "test_reward": 4.336249113082886, "test_mle": 254.56350021362306, "minutes": 24.23843182325363}
+ep 0 1050/1631 reward 4.352 rl 16.086 mle 253.664  25.7 min
+ep 0 1100/1631 reward 4.342 rl 17.105 mle 253.284  27.1 min
+ep 0 1150/1631 reward 4.344 rl 17.010 mle 253.349  28.3 min
+ep 0 1200/1631 reward 4.357 rl 17.310 mle 252.637  29.6 min
+ep 0 1250/1631 reward 4.368 rl 16.037 mle 252.404  30.9 min
+ep 0 1300/1631 reward 4.364 rl 17.159 mle 251.851  32.2 min
+ep 0 1350/1631 reward 4.372 rl 17.220 mle 251.709  33.4 min
+ep 0 1400/1631 reward 4.353 rl 18.685 mle 251.423  34.6 min
+ep 0 1450/1631 reward 4.370 rl 17.574 mle 250.888  35.9 min
+ep 0 1500/1631 reward 4.376 rl 18.362 mle 250.557  37.1 min
+{"epoch": 0, "step": 1500, "test_reward": 4.3624062776565555, "test_mle": 251.4958152770996, "minutes": 37.22006984154383}
+ep 0 1550/1631 reward 4.366 rl 17.631 mle 250.658  38.5 min
+ep 0 1600/1631 reward 4.365 rl 19.292 mle 250.042  39.7 min
+ep 1 19/1631 reward 4.377 rl 17.982 mle 250.826  40.9 min
+ep 1 69/1631 reward 11.545 rl 45.774 mle 659.403  42.2 min
+ep 1 119/1631 reward 11.523 rl 49.024 mle 660.048  43.4 min
+ep 1 169/1631 reward 11.495 rl 46.433 mle 659.513  44.6 min
+ep 1 219/1631 reward 11.499 rl 47.371 mle 657.686  45.7 min
+ep 1 269/1631 reward 11.482 rl 47.096 mle 655.340  46.9 min
+ep 1 319/1631 reward 11.490 rl 47.566 mle 656.664  48.1 min
+ep 1 369/1631 reward 11.514 rl 45.112 mle 656.048  49.3 min
+{"epoch": 1, "step": 2000, "test_reward": 4.383560013771057, "test_mle": 250.03460083007812, "minutes": 49.38942075570424}
+ep 1 419/1631 reward 11.524 rl 44.884 mle 653.941  50.6 min
+ep 1 469/1631 reward 11.564 rl 44.844 mle 654.331  51.8 min
+ep 1 519/1631 reward 11.533 rl 45.237 mle 654.401  53.0 min
+ep 1 569/1631 reward 11.515 rl 44.170 mle 652.683  54.1 min
+ep 1 619/1631 reward 11.513 rl 45.838 mle 652.593  55.3 min
+ep 1 669/1631 reward 11.491 rl 50.794 mle 652.751  56.4 min
+ep 1 719/1631 reward 11.589 rl 51.937 mle 652.741  57.6 min
+ep 1 769/1631 reward 11.548 rl 49.759 mle 651.070  58.7 min
+ep 1 819/1631 reward 11.576 rl 53.113 mle 651.754  59.9 min
+initialised from ckpt_v2/NMD-CLSTM-64/best.pth | new params: 0
+ep 0 50/1631 reward -0.995 rl -0.902 mle 210.207  10.3 min
+ep 0 100/1631 reward -0.959 rl -1.388 mle 209.848  21.0 min
+ep 0 150/1631 reward -0.926 rl -0.982 mle 210.087  22.2 min
+ep 0 200/1631 reward -0.990 rl -1.323 mle 209.799  23.3 min
+ep 0 250/1631 reward -0.984 rl -1.748 mle 209.504  24.5 min
+ep 0 300/1631 reward -0.924 rl -1.993 mle 209.435  25.6 min
+ep 0 350/1631 reward -1.007 rl -1.294 mle 210.068  26.8 min
+ep 0 400/1631 reward -0.956 rl -1.280 mle 209.716  28.0 min
+{"epoch": 0, "step": 400, "test_reward": -0.8260629598982632, "test_mle": 216.62523803710937, "minutes": 28.135947664578755}
+ep 0 450/1631 reward -0.953 rl -1.383 mle 209.936  29.3 min
+Traceback (most recent call last):
+  File "/home/claude/rlchord_repro/train.py", line 366, in <module>
+    main()
+    ~~~~^^
+  File "/home/claude/rlchord_repro/train.py", line 362, in main
+    run_rl(args, data, btr, bte, ckdir, log, device)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/rlchord_repro/train.py", line 301, in run_rl
+    _, acts, r, mle, _ = rollout(args, cur, mc, cm, b, vocab_real, train=True)
+                         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/rlchord_repro/train.py", line 163, in rollout
+    o1, o2, o4, o13, hidden = policy.act(b["state"])
+                              ^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1976, in __getattr__
+    raise AttributeError(
+        f"'{type(self).__name__}' object has no attribute '{name}'"
+    )
+AttributeError: 'BLSTM_OH' object has no attribute 'act'

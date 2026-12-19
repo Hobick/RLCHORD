@@ -1,0 +1,5 @@
+{"args": {"model": "CLSTM", "data_dir": "data", "dataset": "NMD", "seq_len": 64, "epochs": 100, "batch_size": 64, "lr": 0.001, "hidden": 512, "out": "ckpt_cpu", "init": null, "mutual_mc": null, "mutual_c": null, "resume": null, "gamma": 0.99, "beta": 0.7, "target_n": 3, "entropy_c": 0.001, "pg_fixed_beta": null, "max_batches": 0, "test_batches": 0, "eval_every": 1000, "time_budget": 45.0, "threads": 0, "seed": 0}}
+{"epoch": 0, "train_loss": 315.2715572916168, "test_loss": 282.4911075715096, "lr": 0.001, "minutes": 13.720846076806387}
+{"epoch": 1, "train_loss": 257.31079890229523, "test_loss": 262.8227497223885, "lr": 0.001, "minutes": 26.557590905825297}
+{"epoch": 2, "train_loss": 244.29781657300208, "test_loss": 255.87157120243197, "lr": 0.001, "minutes": 38.85896095434825}
+{"epoch": 3, "train_loss": 122.66997561288129, "test_loss": 253.89338733303933, "lr": 0.001, "minutes": 45.25954420566559}

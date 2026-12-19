@@ -1,0 +1,16 @@
+# Jingle Bells - James Lord Pierpont (1857, public domain)
+title: Jingle Bells
+tempo: 120
+time: 4/4
+
+melody:
+E4 1  E4 1  E4 2 |  E4 1  E4 1  E4 2 |  E4 1  G4 1  C4 3/2  D4 1/2 |  E4 4 |
+F4 1  F4 1  F4 3/2  F4 1/2 |  F4 1  E4 1  E4 1  E4 1/2  E4 1/2 |  E4 1  D4 1  D4 1  E4 1 |  D4 2  G4 2 |
+E4 1  E4 1  E4 2 |  E4 1  E4 1  E4 2 |  E4 1  G4 1  C4 3/2  D4 1/2 |  E4 4 |
+F4 1  F4 1  F4 3/2  F4 1/2 |  F4 1  E4 1  E4 1  E4 1/2  E4 1/2 |  G4 1  G4 1  F4 1  D4 1 |  C4 4 |
+
+chords:
+C 4  C 4  C 4  C 4 |
+F 4  C 4  D7 4  G7 4 |
+C 4  C 4  C 4  C 4 |
+F 4  C 4  G7 4  C 4

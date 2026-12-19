@@ -1,0 +1,8 @@
+Sailor's Hornpipe  (108 notes, 130 bpm, bar = 4 quarters)
+
+DQN:
+  | G | G | D7 | D7 | C | Am D7 | C D7 | C G | G | G/D Em C | C D7 | D7 | D7 | Em C/G | C D7 | C G | G |
+  agreement with the reference: same chord 41% of the time, same root 53%
+
+reference:
+  | N G | G | G A7 | A7 D | D G Em | Em Am D | D C D7 | D7 G | G | G C | C A7 | A7 D | D Am D7 | D7 Am D | D C D7 | D7 G | G |

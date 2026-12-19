@@ -1,0 +1,2 @@
+{"args": {"model": "BLSTM", "data_dir": "data", "dataset": "NMD", "seq_len": 64, "epochs": 100, "batch_size": 64, "lr": 0.001, "hidden": 512, "out": "ckpt_cpu", "init": null, "mutual_mc": null, "mutual_c": null, "resume": null, "gamma": 0.99, "beta": 0.7, "target_n": 3, "entropy_c": 0.001, "pg_fixed_beta": null, "max_batches": 0, "test_batches": 0, "eval_every": 1000, "time_budget": 25.0, "threads": 0, "seed": 0}}
+{"epoch": 0, "train_loss": 368.8057736756766, "test_loss": 353.64534562633884, "lr": 0.001, "minutes": 25.63817049662272}

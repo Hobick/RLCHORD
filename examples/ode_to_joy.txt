@@ -1,0 +1,11 @@
+# Ode to Joy - L. van Beethoven, Symphony No. 9 (1824, public domain)
+title: Ode to Joy
+tempo: 110
+time: 4/4
+
+melody:
+E4 1  E4 1  F4 1  G4 1 |  G4 1  F4 1  E4 1  D4 1 |  C4 1  C4 1  D4 1  E4 1 |  E4 3/2  D4 1/2  D4 2 |
+E4 1  E4 1  F4 1  G4 1 |  G4 1  F4 1  E4 1  D4 1 |  C4 1  C4 1  D4 1  E4 1 |  D4 3/2  C4 1/2  C4 2 |
+
+chords:
+C 4  G 4  C 4  G 4  C 4  G 4  C 4  G 2  C 2

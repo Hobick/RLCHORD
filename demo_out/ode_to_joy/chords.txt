@@ -1,0 +1,8 @@
+Ode to Joy  (30 notes, 110 bpm, bar = 4 quarters)
+
+DQN:
+  | C F | G C | C | C | C | C | C G | G |
+  agreement with the reference: same chord 50% of the time, same root 50%
+
+reference:
+  | C | G | C | G | C | G | C | G C |
